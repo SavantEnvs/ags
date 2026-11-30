@@ -1,0 +1,37 @@
+// AGS TRANSLATION SOURCE FILE
+// Format is alternating lines with original game text and replacement
+// text. If you don't want to translate a line, just leave the following
+// line blank. Lines starting with '//' are comments - DO NOT translate
+// them. Special characters such as [ and %%s symbolise things within the
+// game, so should be left in an appropriate place in the message.
+// 
+// Game identification: this lets game to detect a translation meant
+// for another game. These may be left blank too.
+//#GameID=
+//#GameName=
+// ** Translation settings are below
+// ** Leave them as "DEFAULT" to use the game settings
+// The normal font to use - DEFAULT or font number
+//#NormalFont=DEFAULT
+// The speech font to use - DEFAULT or font number
+//#SpeechFont=DEFAULT
+// Text direction - DEFAULT, LEFT or RIGHT
+//#TextDirection=DEFAULT
+// Text encoding hint - ASCII or UTF-8
+//#Encoding=UTF-8
+// Text language, use standard locale strings, like 'en', 'en_US', etc
+//#Language=
+// Whether engine should translate Parser.Said strings automatically - ON or OFF
+//#AutoTranslateParserSaid=OFF
+//  
+// ** REMEMBER, WRITE YOUR TRANSLATION IN THE EMPTY LINES, DO
+// ** NOT CHANGE THE EXISTING TEXT.
+//-----------------------------------------------------------------------------
+//$SECTION:
+//-----------------------------------------------------------------------------
+Hello there
+Bonjour
+Open the door
+Ouvre la porte
+I have [b]two[/b] items
+J'ai deux objets

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AGSEditorDocument Version="3.0.3.2" VersionIndex="4" EditorVersion="3.6.2.0">
+  <Game>
+    <Settings>
+      <GameName>Fuzz Game</GameName>
+      <ColorDepth>TrueColor</ColorDepth>
+      <CustomResolution>320, 200</CustomResolution>
+    </Settings>
+    <Characters>
+      <Character><ID>0</ID><ScriptName>cEgo</ScriptName><RealName>Ego</RealName><StartingRoom>1</StartingRoom></Character>
+    </Characters>
+    <InventoryItems>
+      <InventoryItem><ID>1</ID><Name>iKey</Name><Description>Key</Description></InventoryItem>
+    </InventoryItems>
+    <Cursors>
+      <MouseCursor><ID>0</ID><Name>Walk to</Name></MouseCursor>
+    </Cursors>
+    <Dialogs>
+      <DialogFolder Name="Main">
+        <SubFolders />
+        <Dialogs>
+          <Dialog>
+            <ID>0</ID>
+            <Name>dIntro</Name>
+            <ShowTextParser>False</ShowTextParser>
+            <Script>// Dialog script file
+@S  // Dialog startup entry point
+EGO: Hello there.
+narrator: Welcome.
+return
+@1
+ego: Option one chosen.
+  cEgo.Walk(10, 20);
+option-off 1
+goto-dialog 0
+stop
+</Script>
+            <DialogOptions>
+              <DialogOption><Text>Hi</Text><Say>True</Say><Show>True</Show></DialogOption>
+            </DialogOptions>
+          </Dialog>
+        </Dialogs>
+      </DialogFolder>
+    </Dialogs>
+  </Game>
+</AGSEditorDocument>

@@ -1,0 +1,9 @@
+project: savantenvs/ags
+target: compiler
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/compiler/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_compiler
+    libfuzzer: true
+    timeout: 10

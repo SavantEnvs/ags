@@ -1,0 +1,8 @@
+# Build context for mayhem/Dockerfile: the FULL repo including .git (the grader uses the history);
+# only drop local build output of mayhem/build.sh and editor/OS noise. (No *.o / *.a patterns:
+# upstream tracks PSP/lib/*.a and a seed is a compiled script object.)
+mayhem/build/
+ctrf-report.json
+.DS_Store
+*.swp
+*~

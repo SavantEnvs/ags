@@ -1,0 +1,9 @@
+project: savantenvs/ags
+target: tra
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tra/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_tra
+    libfuzzer: true
+    timeout: 10
