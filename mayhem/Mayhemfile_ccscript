@@ -1,0 +1,9 @@
+project: savantenvs/ags
+target: ccscript
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ccscript/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_ccscript
+    libfuzzer: true
+    timeout: 10

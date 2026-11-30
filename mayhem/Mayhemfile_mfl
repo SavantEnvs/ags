@@ -1,0 +1,9 @@
+project: savantenvs/ags
+target: mfl
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mfl/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_mfl
+    libfuzzer: true
+    timeout: 10

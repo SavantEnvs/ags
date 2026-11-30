@@ -1,0 +1,9 @@
+project: savantenvs/ags
+target: room
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/room/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_room
+    libfuzzer: true
+    timeout: 10
